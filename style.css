@@ -1,0 +1,55 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #1a0f17;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* card utama */
+.card {
+  background: #2a1b2f;
+  padding: 30px 60px;
+  border-radius: 25px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+/* glow pink lucu */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff69b4, #ffb6c1);
+  filter: blur(20px);
+  z-index: -1;
+  opacity: 0.8;
+}
+
+/* tanggal */
+.date {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #ffd6eb;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* jam */
+.time {
+  font-size: 60px;
+  color: #ff69b4;
+  font-weight: bold;
+  letter-spacing: 4px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+  text-shadow:
+    0 0 5px #ff69b4,
+    0 0 10px #ff69b4,
+    0 0 20px #ffb6c1;
+}
